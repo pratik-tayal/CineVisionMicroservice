@@ -1,0 +1,6 @@
+/home/tyl/Learning/devops/homelab/CineVisionMicroserviceProject/emailService/src/main/java/com/kaankaplan/emailService/EmailServiceApplication.java
+/home/tyl/Learning/devops/homelab/CineVisionMicroserviceProject/emailService/src/main/java/com/kaankaplan/emailService/config/FreeMarkerEmailTemplateConfig.java
+/home/tyl/Learning/devops/homelab/CineVisionMicroserviceProject/emailService/src/main/java/com/kaankaplan/emailService/kafka/KafkaConsumer.java
+/home/tyl/Learning/devops/homelab/CineVisionMicroserviceProject/emailService/src/main/java/com/kaankaplan/emailService/business/concretes/EmailServiceImpl.java
+/home/tyl/Learning/devops/homelab/CineVisionMicroserviceProject/emailService/src/main/java/com/kaankaplan/emailService/business/abstracts/EmailService.java
+/home/tyl/Learning/devops/homelab/CineVisionMicroserviceProject/emailService/src/main/java/com/kaankaplan/emailService/dto/EmailMessageKafkaDto.java
